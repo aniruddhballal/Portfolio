@@ -69,10 +69,19 @@ export const projects: Project[] = [
   {
     id: 4,
     name: "mp3fy",
-    tagline: "My music library, with the useful parts of Spotify",
+    tagline: "My music library, across phone and desktop",
     description:
-      "A local MP3 player I built as my alternative to Spotify. Browse folders on an Android phone or SD card, search tracks, reorder the queue, and keep listening in the background. On-demand synced lyrics sit alongside Wrapped-style listening stats and artist/song rankings. Playback state and listening history stay on the phone, with portable backups for reinstalls.",
-    tech: ["React Native", "Expo", "TypeScript", "SQLite", "LRCLIB"],
+      "My alternative to Spotify: an Android MP3 player and Electron desktop companion, packaged and tested on Windows and Ubuntu. Play from local folders, build custom playlists, reorder queues, and follow synced lyrics. Wrapped tracks listening time and rankings across historical periods, with portable backups for reinstalls. Optional private cloud sync combines phone and desktop listening history without double counting; music files and playlist definitions stay on each device. Playback works offline, and the original MP3s remain untouched.",
+    tech: [
+      "React Native",
+      "Expo",
+      "Electron",
+      "TypeScript",
+      "SQLite",
+      "Cloudflare Workers",
+      "D1",
+      "LRCLIB",
+    ],
     category: "Independent tools",
     url: "https://raw.githubusercontent.com/aniruddhballal/mp3fy/main/mp3fy.apk",
     urlLabel: "Download APK",
@@ -103,9 +112,9 @@ export const projects: Project[] = [
   {
     id: 6,
     name: "dedgram",
-    tagline: "Investigating the bot-like accounts behind the endless scroll",
+    tagline: "Tracing repeated content across bot-like Instagram accounts",
     description:
-      "A research toolkit for looking past Instagram reels and examining suspected automated accounts. An Android capture app builds a candidate catalog; a Playwright collector gathers profile details, reel metadata, and visible engagement figures. A public atlas turns reviewed snapshots into profile records and comparisons, preserving source evidence, changing usernames, and missing fields rather than presenting suspicion as conclusive bot detection.",
+      "A research pipeline for investigating suspected automated Instagram accounts. A Playwright batch collector gathers profiles, reel inventories, engagement observations, and covers; an Android app adds individual captures. A static public atlas compares saved records through engagement, geographic and activity charts, repeated text, and manually reviewed cover collections grouped into albums and superalbums. Import histories preserve source evidence and account changes, while coverage labels distinguish complete, partial, and missing observations. Similar content is evidence to investigate, rather than proof of automation or shared ownership.",
     tech: [
       "Java",
       "Android",
