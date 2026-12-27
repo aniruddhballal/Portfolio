@@ -5,11 +5,14 @@ import stravaData from "../../data/strava.json";
 const bestFor = (distance: string) =>
   stravaData.run.pbs.find((pb) => pb.label.split(" (")[0] === distance);
 
-const milestone = bestFor("50K");
+const milestones = stravaData.run.milestones;
 const selectedBests = [
   { distance: "5K", label: "5K" },
   { distance: "10K", label: "10K" },
+  { distance: "15K", label: "15K" },
   { distance: "Half-Marathon", label: "Half marathon" },
+  { distance: "30K", label: "30K" },
+  { distance: "50K", label: "50K" },
 ].flatMap(({ distance, label }) => {
   const best = bestFor(distance);
   return best ? [{ ...best, label }] : [];
@@ -57,25 +60,30 @@ export default function StravaStats() {
       </header>
 
       <div className="endurance-overview">
-        {milestone && (
+        {milestones.length > 0 && (
           <div
             className="endurance-milestone"
             role="group"
-            aria-label="Random 50km for fun"
+            aria-label="The 15 November ritual, since 2025"
           >
-            <p className="endurance-caption">RANDOM</p>
+            <p className="endurance-caption">EVERY YEAR, SINCE 2025</p>
             <p className="endurance-milestone-distance">
               50 <span>km</span>
             </p>
-            <h4>For fun.</h4>
-            <div className="endurance-milestone-detail">
-              <span>
-                <strong>{milestone.time}</strong>
-                <span>50K best effort</span>
-              </span>
-              <time dateTime={milestone.date}>
-                {formatDate(milestone.date)}
-              </time>
+            <h4>
+              The 15 November ritual.{" "}
+              <span className="endurance-ritual-note">For fun.</span>
+            </h4>
+            <div className="endurance-milestone-runs">
+              {milestones.map((run) => (
+                <div className="endurance-milestone-detail" key={run.date}>
+                  <span>
+                    <strong>{run.time}</strong>
+                    <span>{run.distanceKm.toFixed(2)} km</span>
+                  </span>
+                  <time dateTime={run.date}>{new Date(run.date).getUTCFullYear()}</time>
+                </div>
+              ))}
             </div>
           </div>
         )}
@@ -170,7 +178,21 @@ export default function StravaStats() {
             {selectedBests.map((best) => (
               <div key={best.label}>
                 <dt>{best.label}</dt>
-                <dd>{best.time}</dd>
+                <dd>
+                  {best.url ? (
+                    <a
+                      href={best.url}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      aria-label={`${best.label} best: ${best.time}, view on Strava`}
+                    >
+                      {best.time}
+                      <ArrowUpRight size={14} aria-hidden="true" />
+                    </a>
+                  ) : (
+                    best.time
+                  )}
+                </dd>
               </div>
             ))}
           </dl>

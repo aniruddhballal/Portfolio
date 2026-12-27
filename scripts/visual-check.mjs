@@ -174,7 +174,7 @@ for (const [name, viewport] of Object.entries({
       [87, 619],
       [201, 276],
       [614, 1042],
-      [1008, 476],
+      [1313, 968],
     ])
   )
     errors.push(`${name}: annual totals or year order changed`);
@@ -196,23 +196,54 @@ for (const [name, viewport] of Object.entries({
     errors.push(
       `${name}: annual running and cycling bars should use the same scale`,
     );
-  if ((await bests.count()) !== 3)
-    errors.push(`${name}: expected three selected running bests`);
+  if ((await bests.count()) !== 6)
+    errors.push(`${name}: expected six selected running bests`);
   for (const [label, time] of [
     ["5K", "20:44"],
-    ["10K", "46:02"],
+    ["10K", "44:17"],
+    ["15K", "1:15:48"],
     ["Half marathon", "1:57:42"],
+    ["30K", "2:53:19"],
+    ["50K", "5:05:50"],
   ]) {
     const best = bests.filter({ has: page.getByText(label, { exact: true }) });
-    if ((await best.locator("dd").textContent()) !== time)
-      errors.push(`${name}: incorrect ${label} best`);
+    const displayedTime = await best.locator("dd").evaluate((element) => {
+      const copy = element.cloneNode(true);
+      copy.querySelectorAll("small").forEach((node) => node.remove());
+      return copy.textContent.trim();
+    });
+    if (displayedTime !== time) errors.push(`${name}: incorrect ${label} best`);
   }
   if (
     !(await endurance
-      .getByRole("group", { name: "Random 50km for fun", exact: true })
+      .getByRole("group", {
+        name: "The 15 November ritual, since 2025",
+        exact: true,
+      })
       .isVisible())
   )
     errors.push(`${name}: the endurance milestone is missing`);
+  const ritualRuns = endurance.locator(".endurance-milestone-detail");
+  if ((await ritualRuns.count()) !== 2)
+    errors.push(`${name}: expected both annual ritual runs`);
+  for (const [index, distance, time, date] of [
+    [0, "50.00 km", "5:20:43", "2025-11-15"],
+    [1, "50.06 km", "5:05:50", "2026-11-15"],
+  ]) {
+    const run = ritualRuns.nth(index);
+    if (
+      !(await run.textContent()).includes(distance) ||
+      (await run.locator("strong").textContent()) !== time ||
+      (await run.locator("time").getAttribute("datetime")) !== date
+    )
+      errors.push(`${name}: incorrect ritual run for ${date}`);
+  }
+  if (
+    (await endurance
+      .getByRole("link", { name: "More on Strava" })
+      .getAttribute("href")) !== "https://www.strava.com/athletes/111442086"
+  )
+    errors.push(`${name}: athlete profile link is incorrect`);
   const featureOverflow = await endurance.evaluate((section) =>
     [...section.querySelectorAll("*")].some(
       (element) => element.scrollWidth > element.clientWidth + 1,
