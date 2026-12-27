@@ -7,3 +7,6 @@ temp files
 .strava-cache.json
 artifacts/
 __pycache__/
+
+# Local Strava text exports (strava3 input files in the project root)
+/*.txt
