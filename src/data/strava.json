@@ -1,12 +1,12 @@
 {
-  "fetchedAt": "2026-10-20T08:07:32.480Z",
+  "fetchedAt": "2026-12-27T09:59:25.748Z",
   "run": {
     "allTime": {
-      "distanceKm": 1909.18,
-      "timeHours": 171.82,
-      "elevGainM": 9079,
-      "activities": 363,
-      "fetchedAt": "2026-10-20T08:05:50.020Z"
+      "distanceKm": 2214.74,
+      "timeHours": 198.99,
+      "elevGainM": 10461,
+      "activities": 430,
+      "fetchedAt": "2026-12-27T09:59:25.748Z"
     },
     "pbs": [
       {
@@ -83,11 +83,11 @@
   },
   "ride": {
     "allTime": {
-      "distanceKm": 2411.53,
-      "timeHours": 236.99,
-      "elevGainM": 17175,
-      "activities": 191,
-      "fetchedAt": "2026-10-20T08:07:32.480Z"
+      "distanceKm": 2903.78,
+      "timeHours": 264.29,
+      "elevGainM": 20729,
+      "activities": 276,
+      "fetchedAt": "2026-12-27T09:59:25.748Z"
     },
     "pbs": [
       {
@@ -2066,16 +2066,151 @@
     {
       "weekStart": "2026-10-19",
       "run": {
-        "distanceKm": 0,
-        "timeHours": 0,
-        "elevGainM": 0,
-        "activities": 0
+        "distanceKm": 13.49,
+        "timeHours": 1.21,
+        "elevGainM": 64,
+        "activities": 5
       },
       "ride": {
-        "distanceKm": 10.49,
-        "timeHours": 0.71,
-        "elevGainM": 78,
+        "distanceKm": 31.19,
+        "timeHours": 1.98,
+        "elevGainM": 233,
+        "activities": 9
+      }
+    },
+    {
+      "weekStart": "2026-10-26",
+      "run": {
+        "distanceKm": 22.91,
+        "timeHours": 1.9,
+        "elevGainM": 152,
+        "activities": 4
+      },
+      "ride": {
+        "distanceKm": 21,
+        "timeHours": 1.19,
+        "elevGainM": 136,
+        "activities": 4
+      }
+    },
+    {
+      "weekStart": "2026-11-02",
+      "run": {
+        "distanceKm": 29.97,
+        "timeHours": 2.63,
+        "elevGainM": 148,
+        "activities": 7
+      },
+      "ride": {
+        "distanceKm": 63.53,
+        "timeHours": 3.68,
+        "elevGainM": 455,
+        "activities": 14
+      }
+    },
+    {
+      "weekStart": "2026-11-09",
+      "run": {
+        "distanceKm": 93.65,
+        "timeHours": 9.14,
+        "elevGainM": 405,
+        "activities": 10
+      },
+      "ride": {
+        "distanceKm": 40.29,
+        "timeHours": 2.15,
+        "elevGainM": 305,
+        "activities": 10
+      }
+    },
+    {
+      "weekStart": "2026-11-16",
+      "run": {
+        "distanceKm": 4.37,
+        "timeHours": 0.36,
+        "elevGainM": 29,
+        "activities": 5
+      },
+      "ride": {
+        "distanceKm": 33.78,
+        "timeHours": 2.02,
+        "elevGainM": 265,
+        "activities": 8
+      }
+    },
+    {
+      "weekStart": "2026-11-23",
+      "run": {
+        "distanceKm": 22.63,
+        "timeHours": 1.82,
+        "elevGainM": 128,
+        "activities": 6
+      },
+      "ride": {
+        "distanceKm": 24.15,
+        "timeHours": 1.47,
+        "elevGainM": 172,
         "activities": 3
+      }
+    },
+    {
+      "weekStart": "2026-11-30",
+      "run": {
+        "distanceKm": 28.74,
+        "timeHours": 2.45,
+        "elevGainM": 129,
+        "activities": 7
+      },
+      "ride": {
+        "distanceKm": 65.69,
+        "timeHours": 3.49,
+        "elevGainM": 481,
+        "activities": 9
+      }
+    },
+    {
+      "weekStart": "2026-12-07",
+      "run": {
+        "distanceKm": 32.13,
+        "timeHours": 2.8,
+        "elevGainM": 150,
+        "activities": 10
+      },
+      "ride": {
+        "distanceKm": 90.34,
+        "timeHours": 4.88,
+        "elevGainM": 629,
+        "activities": 15
+      }
+    },
+    {
+      "weekStart": "2026-12-14",
+      "run": {
+        "distanceKm": 25.31,
+        "timeHours": 2.2,
+        "elevGainM": 88,
+        "activities": 8
+      },
+      "ride": {
+        "distanceKm": 80.95,
+        "timeHours": 4.14,
+        "elevGainM": 586,
+        "activities": 12
+      }
+    },
+    {
+      "weekStart": "2026-12-21",
+      "run": {
+        "distanceKm": 32.36,
+        "timeHours": 2.65,
+        "elevGainM": 89,
+        "activities": 5
+      },
+      "ride": {
+        "distanceKm": 51.82,
+        "timeHours": 3.01,
+        "elevGainM": 370,
+        "activities": 4
       }
     }
   ],
@@ -2740,17 +2875,49 @@
       "month": "2026-10",
       "label": "Oct 2026",
       "run": {
-        "distanceKm": 24.65,
-        "timeHours": 2.28,
-        "elevGainM": 138,
-        "activities": 4
+        "distanceKm": 61.05,
+        "timeHours": 5.39,
+        "elevGainM": 354,
+        "activities": 13
       },
       "ride": {
-        "distanceKm": 60.28,
-        "timeHours": 3.73,
-        "elevGainM": 409,
-        "activities": 15
+        "distanceKm": 89.51,
+        "timeHours": 5.62,
+        "elevGainM": 640,
+        "activities": 23
       }
+    },
+    {
+      "month": "2026-11",
+      "run": {
+        "distanceKm": 150.62,
+        "timeHours": 13.94,
+        "elevGainM": 710,
+        "activities": 28
+      },
+      "ride": {
+        "distanceKm": 189.53,
+        "timeHours": 10.68,
+        "elevGainM": 1380,
+        "activities": 38
+      },
+      "label": "Nov 2026"
+    },
+    {
+      "month": "2026-12",
+      "run": {
+        "distanceKm": 118.54,
+        "timeHours": 10.11,
+        "elevGainM": 456,
+        "activities": 30
+      },
+      "ride": {
+        "distanceKm": 273.49,
+        "timeHours": 14.73,
+        "elevGainM": 1943,
+        "activities": 39
+      },
+      "label": "Dec 2026"
     }
   ],
   "annual": [
@@ -2817,16 +2984,16 @@
     {
       "year": 2026,
       "run": {
-        "distanceKm": 1007.81,
-        "timeHours": 89.69,
-        "elevGainM": 3177,
-        "activities": 167
+        "distanceKm": 1313.37,
+        "timeHours": 116.86,
+        "elevGainM": 4559,
+        "activities": 234
       },
       "ride": {
-        "distanceKm": 475.62,
-        "timeHours": 25.73,
-        "elevGainM": 2810,
-        "activities": 63
+        "distanceKm": 967.87,
+        "timeHours": 53.03,
+        "elevGainM": 6364,
+        "activities": 148
       }
     }
   ]
