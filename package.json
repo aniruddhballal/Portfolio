@@ -13,6 +13,7 @@
     "format": "prettier --write src/App.tsx src/components/CreativeModal.tsx src/components/StravaStats/StravaStats.tsx src/portfolio.css scripts/visual-check.mjs index.html README.md",
     "strava": "tsx scripts/fetch-strava.ts",
     "strava2": "tsx scripts/manual-activity-logger.ts",
+    "strava3": "node scripts/import-strava.mjs",
     "strava:auth": "tsx scripts/authorize-strava.ts"
   },
   "dependencies": {

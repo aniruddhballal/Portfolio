@@ -27,6 +27,16 @@ The endurance feature shows a "Random 50km for fun" highlight, lifetime running 
 
 ## Checks
 
+### Import copied Strava activity listings
+
+Run `npm run strava3` to read the activity `.txt` file in the project root and update `src/data/strava.json`. If there are multiple exports, select one with `npm run strava3 -- "filename.txt"`.
+
+Keep a **complete cumulative listing starting Monday, 19 October 2026**, extending it with new activities for future imports. One-line public rows and split-line private rows are supported, including HTML tab entities, `m:ss`/`h:mm:ss` durations, and comma-separated numbers. Running and cycling update lifetime, weekly, monthly and annual totals. Other sports are validated but skipped; best efforts stay unchanged because the listing does not supply them. The snapshot date records import time, while the console reports the activity date range.
+
+The importer replaces the existing overlapping weekly totals before adding the listing. `scripts/strava-import-state.json` preserves the original snapshot and hashes to prevent duplicate imports. Keep that file. Repeating an unchanged import does nothing; a corrected cumulative export rebuilds from the original baseline. If another script or a manual edit changes the snapshot, import stops so those changes can be reconciled first. Parsing errors also stop the import without updating data. Activity titles and private/public visibility are not published.
+
+Check the importer with `node --test scripts/import-strava.test.mjs`.
+
 ```sh
 npm run lint
 npm run build
