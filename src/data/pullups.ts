@@ -7,7 +7,7 @@ export const pullups: PullupDay[] = [
   { date: "2026-12-29", tree: [7, 7, 6, 8], parking: [] },
   { date: "2026-12-30", tree: [10, 8], parking: [12] },
   { date: "2026-12-31", tree: [10, 10], parking: [12] },
-  { date: "2027-01-01", tree: [8, 8], parking: [12, 12] },
+  { date: "2027-01-01", tree: [8, 8, 10, 10], parking: [12, 12, 12] },
 ];
 
 export const asDate = (date: string) => new Date(`${date}T00:00:00Z`);
@@ -25,7 +25,7 @@ export function weekLabel(date: string) {
   const year = thursday.getUTCFullYear();
   const week = Math.ceil(
     ((thursday.getTime() - asDate(`${year}-01-01`).getTime()) / 86400000 + 1) /
-      7,
+    7,
   );
   return `${year} W${String(week).padStart(2, "0")}`;
 }
