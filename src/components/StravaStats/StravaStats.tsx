@@ -53,11 +53,13 @@ export default function StravaStats() {
       className="strava-stats"
       aria-labelledby="endurance-title"
     >
-      <header className="endurance-header">
-        <p className="eyebrow">ENDURANCE / THE LONG VIEW</p>
+      <header className="creative-heading">
         <h3 id="endurance-title">Going the distance.</h3>
-        <p>Running and riding, away from the screen.</p>
+        <span>ENDURANCE / THE LONG VIEW</span>
       </header>
+      <p className="endurance-description">
+        Running and riding, away from the screen.
+      </p>
 
       <div className="endurance-overview">
         {milestones.length > 0 && (

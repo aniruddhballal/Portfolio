@@ -907,7 +907,7 @@ h3 em {
 }
 /* A small endurance feature, with the full training history on Strava. */
 .strava-wrap {
-  margin-top: 120px;
+  margin-top: 112px;
 }
 .endurance-header {
   margin-bottom: 30px;
@@ -1682,7 +1682,7 @@ h3 em {
     grid-template-columns: repeat(2, 1fr);
   }
   .strava-wrap {
-    margin-top: 90px;
+    margin-top: 112px;
   }
   .endurance-overview {
     grid-template-columns: 1fr;
@@ -1964,11 +1964,7 @@ h3 em {
 
 /* Strength follows the endurance chapter's paper, ink, and terracotta palette. */
 .pullup-stats {
-  margin-top: 80px;
-}
-.pullup-stats h3 {
-  font: 400 clamp(36px, 4vw, 54px)/1.15 var(--font-display);
-  letter-spacing: -0.035em;
+  margin-top: 112px;
 }
 .pullup-current {
   display: grid;
@@ -2639,4 +2635,18 @@ h3 em {
 }
 .pullup-controls .pullup-pair-tabs {
   margin-bottom: 0;
+}
+
+.endurance-description {
+  margin: 24px 0;
+  color: #50645f;
+  font: 14px/1.6 var(--font-body);
+}
+.pullup-stats > .pullup-panel {
+  margin-top: 24px;
+}
+
+.strava-stats > .creative-heading > span,
+.pullup-stats > .creative-heading > span {
+  font-family: "DM Mono", monospace;
 }

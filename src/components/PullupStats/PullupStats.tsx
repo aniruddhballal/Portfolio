@@ -89,9 +89,9 @@ export default function PullupStats() {
       id="strength"
       aria-labelledby="strength-title"
     >
-      <header className="endurance-header">
-        <p className="eyebrow">PULLUPS / ONE SET AT A TIME</p>
+      <header className="creative-heading">
         <h3 id="strength-title">i hang from trees and stuff..</h3>
+        <span>PULLUPS / ONE SET AT A TIME</span>
       </header>
       <div
         className="pullup-panel"
