@@ -4,6 +4,7 @@ import { collaborations, projects, type Project } from "./data/projects";
 import { creativeItems, type CreativeItem } from "./data/creative";
 import StravaStats from "./components/StravaStats/StravaStats";
 import CreativeModal from "./components/CreativeModal";
+import PullupStats from "./components/PullupStats/PullupStats";
 
 const email = "aniruddhballaldeeksha@gmail.com";
 const filters = ["All", "Independent tools", "Finance", "Security"] as const;
@@ -639,6 +640,7 @@ function Elsewhere() {
         </div>
         <div className="strava-wrap">
           <StravaStats />
+          <PullupStats />
         </div>
       </div>
       <CreativeModal item={active} onClose={() => setActive(null)} />

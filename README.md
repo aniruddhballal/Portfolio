@@ -48,3 +48,15 @@ npm run format
 `test:visual` expects a running local Vite server at `http://localhost:5173/`; set `PORTFOLIO_TEST_URL` to use another URL. It uses Playwright with Microsoft Edge on Windows and Playwright Chromium elsewhere. The test captures desktop, tablet, mobile, and compact screenshots in ignored `artifacts/` and checks accessibility, filters, dialogs, keyboard interaction, mobile navigation, endurance highlights, and horizontal overflow. Update the expected running bests in the check when refreshing the snapshot. On non-Windows systems, install the browser with `npx playwright install chromium` if needed.
 
 `test:artwork` uses the same server setting and checks every artwork in Chromium and Firefox at six screen sizes, including landscape. It also checks delayed loading, failed requests and retry, stable dialog sizing, accessibility, focus restoration, and writing layout. Install Firefox with `npx playwright install firefox` if needed. Screenshots are saved in ignored `artifacts/`.
+
+### Pull-up log
+
+The strength tracker sits below endurance in Elsewhere. Add dated entries to
+`src/data/pullups.ts` in ascending date order. Each location stores an array of
+reps per set; use an empty array when no sets were recorded at that location.
+Totals, location splits, set counts, daily activity squares, and cumulative charts
+are derived from these entries. Current-period cards use Asia/Kolkata dates;
+weeks run Monday–Sunday with ISO week numbers (1 January 2027 is in 2026 W53).
+Blank days indicate missing records rather than confirmed rest days.
+
+Run `npx tsx scripts/pullups.test.ts` to verify totals and year-boundary calculations.
