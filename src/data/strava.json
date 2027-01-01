@@ -1,12 +1,12 @@
 {
-  "fetchedAt": "2026-12-27T09:59:25.748Z",
+  "fetchedAt": "2027-01-01T15:17:50.921Z",
   "run": {
     "allTime": {
-      "distanceKm": 2214.74,
-      "timeHours": 198.99,
-      "elevGainM": 10461,
-      "activities": 430,
-      "fetchedAt": "2026-12-27T09:59:25.748Z"
+      "distanceKm": 2254.31,
+      "timeHours": 202.46,
+      "elevGainM": 10646,
+      "activities": 437,
+      "fetchedAt": "2027-01-01T15:17:50.921Z"
     },
     "pbs": [
       {
@@ -86,7 +86,7 @@
     "milestones": [
       {
         "date": "2025-11-15",
-        "distanceKm": 50.0,
+        "distanceKm": 50,
         "time": "5:20:43"
       },
       {
@@ -98,11 +98,11 @@
   },
   "ride": {
     "allTime": {
-      "distanceKm": 2903.78,
-      "timeHours": 264.29,
-      "elevGainM": 20729,
-      "activities": 276,
-      "fetchedAt": "2026-12-27T09:59:25.748Z"
+      "distanceKm": 2980.94,
+      "timeHours": 268.52,
+      "elevGainM": 21257,
+      "activities": 282,
+      "fetchedAt": "2027-01-01T15:17:50.921Z"
     },
     "pbs": [
       {
@@ -2216,16 +2216,31 @@
     {
       "weekStart": "2026-12-21",
       "run": {
-        "distanceKm": 32.36,
-        "timeHours": 2.65,
-        "elevGainM": 89,
-        "activities": 5
+        "distanceKm": 41,
+        "timeHours": 3.37,
+        "elevGainM": 120,
+        "activities": 7
       },
       "ride": {
         "distanceKm": 51.82,
         "timeHours": 3.01,
         "elevGainM": 370,
         "activities": 4
+      }
+    },
+    {
+      "weekStart": "2026-12-28",
+      "run": {
+        "distanceKm": 30.93,
+        "timeHours": 2.76,
+        "elevGainM": 154,
+        "activities": 5
+      },
+      "ride": {
+        "distanceKm": 77.16,
+        "timeHours": 4.23,
+        "elevGainM": 528,
+        "activities": 6
       }
     }
   ],
@@ -2921,18 +2936,34 @@
     {
       "month": "2026-12",
       "run": {
-        "distanceKm": 118.54,
-        "timeHours": 10.11,
-        "elevGainM": 456,
-        "activities": 30
+        "distanceKm": 157.57,
+        "timeHours": 13.55,
+        "elevGainM": 635,
+        "activities": 36
       },
       "ride": {
-        "distanceKm": 273.49,
-        "timeHours": 14.73,
-        "elevGainM": 1943,
-        "activities": 39
+        "distanceKm": 333.76,
+        "timeHours": 18.08,
+        "elevGainM": 2357,
+        "activities": 44
       },
       "label": "Dec 2026"
+    },
+    {
+      "month": "2027-01",
+      "run": {
+        "distanceKm": 0.54,
+        "timeHours": 0.03,
+        "elevGainM": 6,
+        "activities": 1
+      },
+      "ride": {
+        "distanceKm": 16.89,
+        "timeHours": 0.88,
+        "elevGainM": 114,
+        "activities": 1
+      },
+      "label": "Jan 2027"
     }
   ],
   "annual": [
@@ -2999,16 +3030,31 @@
     {
       "year": 2026,
       "run": {
-        "distanceKm": 1313.37,
-        "timeHours": 116.86,
-        "elevGainM": 4559,
-        "activities": 234
+        "distanceKm": 1352.4,
+        "timeHours": 120.3,
+        "elevGainM": 4738,
+        "activities": 240
       },
       "ride": {
-        "distanceKm": 967.87,
-        "timeHours": 53.03,
-        "elevGainM": 6364,
-        "activities": 148
+        "distanceKm": 1028.14,
+        "timeHours": 56.38,
+        "elevGainM": 6778,
+        "activities": 153
+      }
+    },
+    {
+      "year": 2027,
+      "run": {
+        "distanceKm": 0.54,
+        "timeHours": 0.03,
+        "elevGainM": 6,
+        "activities": 1
+      },
+      "ride": {
+        "distanceKm": 16.89,
+        "timeHours": 0.88,
+        "elevGainM": 114,
+        "activities": 1
       }
     }
   ]

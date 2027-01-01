@@ -87,7 +87,7 @@
       "milestones": [
         {
           "date": "2025-11-15",
-          "distanceKm": 50.0,
+          "distanceKm": 50,
           "time": "5:20:43"
         },
         {
@@ -2848,6 +2848,6 @@
     ]
   },
   "start": "2026-10-19",
-  "sourceHash": "cfc8b6d3e4ed8836d7fe3417664ccf2b2a0d0bd267d1a91f0ce5b848c8391d77",
-  "outputHash": "3404b3ba6a39ce078b048168ba87046760c0e3235e6260126112b63ce8996f7b"
+  "sourceHash": "2bbf8ecb9ecd6826b25e04e2440d9597b58786645d12080627fd8aa01baf4de7",
+  "outputHash": "0691c299c11fb175a46673847579008b43ae7d562ad22b34c29c695c18c59127"
 }
