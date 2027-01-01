@@ -2650,3 +2650,10 @@ h3 em {
 .pullup-stats > .creative-heading > span {
   font-family: "DM Mono", monospace;
 }
+
+.pullup-grid button[data-future="true"],
+.pullup-aggregate-groups button[data-future="true"] {
+  border: 1px dashed #bfc5bc;
+  box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.4);
+  cursor: default;
+}

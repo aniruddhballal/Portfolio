@@ -167,7 +167,7 @@ export default function PullupStats() {
                           backgroundColor: outside
                             ? "#eeece6"
                             : future
-                              ? "#d4d4d4"
+                              ? "#efeee8"
                               : `color-mix(in srgb, #193337 ${activityIntensity(value, gridMax) * 100}%, #ffffff)`,
                         }}
                         data-outside={outside}
@@ -185,7 +185,7 @@ export default function PullupStats() {
                           style={{
                             backgroundColor:
                               monday(date) > today
-                                ? "#d4d4d4"
+                                ? "#efeee8"
                                 : `color-mix(in srgb, #b63e22 ${activityIntensity(totals(weeklyDays.get(monday(date)) ?? []).reps, weeklyMax) * 100}%, #ffffff)`,
                           }}
                           aria-label={`${weekSpan(date)}: ${monday(date) > today ? "Future week" : count(weeklyDays.get(monday(date)) ?? [])}`}
@@ -225,7 +225,7 @@ export default function PullupStats() {
                           backgroundColor: beforeRecord
                             ? "#eeece6"
                             : future
-                              ? "#d4d4d4"
+                              ? "#efeee8"
                               : `color-mix(in srgb, #193337 ${activityIntensity(totals(cell.days).reps, childMax) * 100}%, #fff)`,
                         }}
                       />
@@ -249,7 +249,7 @@ export default function PullupStats() {
                     style={{
                       backgroundColor:
                         group.start > today
-                          ? "#d4d4d4"
+                          ? "#efeee8"
                           : `color-mix(in srgb, #b63e22 ${activityIntensity(totals(group.days).reps, parentMax) * 100}%, #fff)`,
                     }}
                   />
