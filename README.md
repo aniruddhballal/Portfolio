@@ -54,9 +54,9 @@ npm run format
 The strength tracker sits below endurance in Elsewhere. Add dated entries to
 `src/data/pullups.ts` in ascending date order. Each location stores an array of
 reps per set; use an empty array when no sets were recorded at that location.
-Totals, location splits, set counts, daily activity squares, and cumulative charts
-are derived from these entries. Current-period cards use Asia/Kolkata dates;
-weeks run Monday–Sunday with ISO week numbers (1 January 2027 is in 2026 W53).
+Totals, location splits, set counts, daily activity squares, and weekly summary
+squares are derived from these entries. Current-period cards use Asia/Kolkata dates;
+weeks run Monday–Sunday and are displayed as date ranges.
 Blank days indicate missing records rather than confirmed rest days.
 
 Run `npx tsx scripts/pullups.test.ts` to verify totals and year-boundary calculations.

@@ -2068,7 +2068,7 @@ h3 em {
 }
 .pullup-day-labels {
   display: grid;
-  grid-template-rows: repeat(7, 13px);
+  grid-template-rows: repeat(8, 13px);
   gap: 4px;
   font: 9px/13px var(--font-mono);
   color: #50645f;
@@ -2076,7 +2076,7 @@ h3 em {
 .pullup-grid {
   flex: 1;
   display: grid;
-  grid-template-rows: repeat(7, 13px);
+  grid-template-rows: repeat(8, 13px);
   grid-auto-flow: column;
   grid-auto-columns: minmax(10px, 1fr);
   gap: 4px;
@@ -2087,25 +2087,9 @@ h3 em {
   border-radius: 2px;
   cursor: pointer;
 }
-.pullup-stats [data-level="0"] {
-  background: #e3e8df;
-}
-.pullup-stats [data-level="1"] {
-  background: #adc3ad;
-}
-.pullup-stats [data-level="2"] {
-  background: #5f826d;
-}
-.pullup-stats [data-level="3"] {
-  background: #193337;
-}
 .pullup-grid button[data-outside="true"] {
   opacity: 0.2;
   cursor: default;
-}
-.pullup-grid button[aria-pressed="true"] {
-  outline: 2px solid #b63e22;
-  outline-offset: 1px;
 }
 .pullup-grid-caption {
   display: flex;
@@ -2310,4 +2294,349 @@ h3 em {
   .pullup-chart {
     min-width: 600px;
   }
+}
+.pullup-grid-caption > span:last-child {
+  flex-wrap: wrap;
+  gap: 8px 14px;
+}
+.pullup-grid-key {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+}
+
+.pullup-grid-caption i.pullup-intensity-gradient {
+  width: 90px;
+  background: linear-gradient(to right, #ffffff, #193337);
+}
+.pullup-calendar {
+  min-width: 0;
+  width: max-content;
+}
+.pullup-day-labels {
+  width: 22px;
+  flex-shrink: 0;
+}
+.pullup-grid {
+  flex: none;
+  grid-auto-columns: 13px;
+}
+.pullup-months {
+  min-width: 0;
+  width: max-content;
+  grid-auto-columns: 13px;
+  padding-left: 32px;
+}
+.pullup-months[hidden] {
+  display: none;
+}
+
+.pullup-grid-range {
+  color: #50645f;
+  font: 11px/1.6 var(--font-mono);
+}
+/* Use the ritual year's Fraunces numerals without changing surrounding labels. */
+@font-face {
+  font-family: "Activity numerals";
+  font-style: normal;
+  font-weight: 100 900;
+  font-display: swap;
+  src: url("https://fonts.gstatic.com/s/fraunces/v40/6NUh8FyLNQOQZAnv9bYEvDiIdE9Ea92uemAk_WBq8U_9v0c2Wa0K7iN7hzFUPJH58nib1603gg7S2nfgRYIctxujDg.ttf")
+    format("truetype");
+  unicode-range: U+0030-0039;
+}
+.strava-stats,
+.pullup-stats {
+  --font-display: "Activity numerals", "Fraunces", Georgia, serif;
+  --font-mono: "Activity numerals", "DM Sans", Arial, sans-serif;
+  --font-body: "Activity numerals", "DM Sans", Arial, sans-serif;
+  font-family: var(--font-body);
+}
+
+.pullup-grid-caption i.pullup-week-gradient {
+  width: 90px;
+  background: linear-gradient(to right, #ffffff, #b63e22);
+}
+
+.pullup-scale-legend {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 6px;
+}
+.pullup-scale-legend > div {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.pullup-scale-legend i {
+  display: block;
+  flex-shrink: 0;
+}
+
+.pullup-grid-caption {
+  justify-content: flex-start;
+}
+.pullup-grid-caption-top {
+  margin-top: 0;
+  margin-bottom: 18px;
+}
+
+.pullup-row-labels {
+  display: grid;
+  grid-template-rows: 115px 13px;
+  gap: 4px;
+  width: 38px;
+  flex-shrink: 0;
+  justify-items: center;
+  align-items: center;
+  color: #50645f;
+  font: 9px/13px var(--font-mono);
+}
+.pullup-daily-row-label {
+  transform: rotate(-90deg);
+}
+.pullup-months {
+  padding-left: 48px;
+}
+
+.pullup-calendar {
+  width: 100%;
+}
+.pullup-grid {
+  flex: 1;
+  min-width: 0;
+  column-gap: clamp(1px, 0.3vw, 4px);
+}
+.pullup-months {
+  width: 100%;
+  column-gap: clamp(1px, 0.3vw, 4px);
+}
+.pullup-grid button:disabled {
+  cursor: default;
+}
+
+/* Match both axes to the available column width so every activity cell is square. */
+.pullup-calendar {
+  --activity-gap: clamp(1px, 0.3vw, 4px);
+  align-items: stretch;
+}
+.pullup-grid {
+  grid-template-rows: repeat(8, auto);
+  gap: var(--activity-gap);
+  align-content: start;
+}
+.pullup-grid button {
+  width: 100%;
+  min-width: 0;
+  aspect-ratio: 1;
+  height: auto;
+  min-height: 0;
+}
+.pullup-row-labels {
+  grid-template-rows: repeat(8, minmax(0, 1fr));
+  gap: var(--activity-gap);
+}
+.pullup-daily-row-label {
+  grid-row: 1 / span 7;
+}
+.pullup-row-labels > span:last-child {
+  grid-row: 8;
+}
+.pullup-months {
+  font-size: clamp(6px, 0.7vw, 9px);
+}
+.pullup-months > span {
+  min-width: 0;
+}
+
+.pullup-grid button[data-future="true"] {
+  border-color: #c4c4c4;
+  cursor: default;
+}
+
+.pullup-months {
+  font-size: 12px;
+  line-height: 1.5;
+}
+.pullup-row-labels {
+  font-size: 10px;
+}
+
+.pullup-months {
+  padding-left: 0;
+}
+.pullup-grid .pullup-week-total {
+  margin-top: 6px;
+}
+
+.pullup-months {
+  column-gap: 0;
+}
+.pullup-months > span {
+  text-align: center;
+}
+
+.pullup-pair-tabs {
+  margin-bottom: 24px;
+}
+.pullup-aggregate-groups {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(48px, 1fr));
+  gap: 20px 14px;
+}
+.pullup-aggregate-group {
+  min-width: 0;
+}
+.pullup-aggregate-group > p {
+  margin: 0 0 12px;
+  text-align: center;
+  color: #50645f;
+  font: 12px/1.5 var(--font-body);
+}
+.pullup-aggregate-children {
+  display: grid;
+  gap: 4px;
+}
+.pullup-aggregate-children > span,
+.pullup-aggregate-groups button {
+  aspect-ratio: 1;
+  width: 100%;
+  min-width: 0;
+  padding: 0;
+  border-radius: 2px;
+}
+.pullup-aggregate-groups button {
+  display: block;
+  border: 1px solid #becac1;
+  cursor: default;
+}
+
+.pullup-aggregate-groups [data-future="true"] {
+  border-color: #c4c4c4;
+}
+.pullup-aggregate-parent {
+  display: grid;
+  margin-top: 10px;
+}
+.pullup-aggregate-groups[data-view="monthly, yearly"] {
+  grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+}
+.pullup-aggregate-groups[data-view="monthly, yearly"]
+  .pullup-aggregate-children {
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+}
+.pullup-aggregate-groups[data-view="monthly, yearly"] .pullup-aggregate-parent {
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+}
+.pullup-aggregate-groups[data-view="yearly, lifely"] .pullup-aggregate-children,
+.pullup-aggregate-groups[data-view="yearly, lifely"] .pullup-aggregate-parent {
+  grid-template-columns: repeat(auto-fill, minmax(48px, 72px));
+}
+
+/* A single responsive cell size is shared by every paired view. */
+.pullup-panel {
+  container-type: inline-size;
+  --pullup-gap: clamp(1px, 0.3vw, 4px);
+  --pullup-cell-size: calc(
+    (100cqw - (var(--pullup-columns) - 1) * var(--pullup-gap)) /
+      var(--pullup-columns)
+  );
+}
+.pullup-grid {
+  gap: var(--pullup-gap);
+}
+.pullup-grid button,
+.pullup-aggregate-groups button,
+.pullup-aggregate-children > span {
+  width: var(--pullup-cell-size);
+  height: var(--pullup-cell-size);
+  aspect-ratio: 1;
+}
+.pullup-aggregate-groups,
+.pullup-aggregate-groups[data-view="monthly, yearly"] {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: start;
+  gap: 20px 16px;
+}
+.pullup-aggregate-group {
+  min-width: 60px;
+}
+.pullup-aggregate-children {
+  justify-content: center;
+  grid-template-columns: var(--pullup-cell-size);
+  gap: var(--pullup-gap);
+}
+.pullup-aggregate-parent {
+  grid-template-columns: var(--pullup-cell-size);
+  justify-content: center;
+}
+.pullup-aggregate-groups[data-view="monthly, yearly"]
+  .pullup-aggregate-children {
+  grid-template-columns: repeat(4, var(--pullup-cell-size));
+}
+.pullup-aggregate-groups[data-view="monthly, yearly"] .pullup-aggregate-parent {
+  grid-template-columns: var(--pullup-cell-size);
+}
+.pullup-aggregate-groups[data-view="yearly, lifely"]
+  .pullup-aggregate-children {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: start;
+}
+.pullup-aggregate-groups[data-view="yearly, lifely"] .pullup-aggregate-parent {
+  grid-template-columns: var(--pullup-cell-size);
+  justify-content: start;
+}
+
+.pullup-grid button[data-before-record="true"],
+.pullup-aggregate-groups button[data-before-record="true"] {
+  opacity: 1;
+  background-image: repeating-linear-gradient(
+    135deg,
+    transparent 0 3px,
+    #d4d0c5 3px 4px
+  );
+  border: 1px dashed #bbb7ad;
+  cursor: default;
+}
+
+.pullup-aggregate-groups[data-view="weekly, monthly"] {
+  display: grid;
+  grid-template-columns: repeat(var(--month-count), minmax(0, 1fr));
+  gap: 0;
+}
+.pullup-aggregate-groups[data-view="weekly, monthly"] .pullup-aggregate-group {
+  min-width: 0;
+}
+
+.pullup-grid-range {
+  text-align: right;
+}
+.pullup-grid-max {
+  display: block;
+  margin-top: 5px;
+}
+
+.pullup-stats > .pullup-panel {
+  border-top: 1px solid #becac1;
+}
+
+.pullup-grid-max {
+  margin-top: 8px;
+  color: #b63e22;
+  font: 500 clamp(20px, 2.2vw, 28px)/1.2 var(--font-display);
+  letter-spacing: -0.025em;
+}
+.pullup-grid-range {
+  margin-left: auto;
+}
+
+.pullup-controls {
+  align-items: center;
+  flex-wrap: wrap;
+}
+.pullup-controls .pullup-pair-tabs {
+  margin-bottom: 0;
 }

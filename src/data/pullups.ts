@@ -49,3 +49,8 @@ export function totals(days: PullupDay[]) {
     sets: treeSets + parkingSets,
   };
 }
+
+// Continuous intensity, shared across years so daily totals remain comparable.
+export function activityIntensity(reps: number, maxReps: number) {
+  return maxReps > 0 ? Math.max(0, Math.min(1, reps / maxReps)) : 0;
+}

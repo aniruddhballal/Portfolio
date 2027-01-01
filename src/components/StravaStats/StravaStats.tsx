@@ -68,7 +68,7 @@ export default function StravaStats() {
           >
             <p className="endurance-caption">EVERY YEAR, SINCE 2025</p>
             <p className="endurance-milestone-distance">
-              50 <span>km</span>
+              50 <span>km run</span>
             </p>
             <h4>
               The 15 November ritual.{" "}
@@ -81,7 +81,9 @@ export default function StravaStats() {
                     <strong>{run.time}</strong>
                     <span>{run.distanceKm.toFixed(2)} km</span>
                   </span>
-                  <time dateTime={run.date}>{new Date(run.date).getUTCFullYear()}</time>
+                  <time dateTime={run.date}>
+                    {new Date(run.date).getUTCFullYear()}
+                  </time>
                 </div>
               ))}
             </div>
